@@ -1,0 +1,52 @@
+{
+  "site_name": "Brian Cromley \u2014 Official Personal Website",
+  "tagline": "Leadership. Vision. Global Success.",
+  "pages": [
+    {
+      "title": "Home",
+      "file": "index.html"
+    },
+    {
+      "title": "About Me",
+      "file": "about.html"
+    },
+    {
+      "title": "Our Business",
+      "file": "business.html"
+    },
+    {
+      "title": "How It Works",
+      "file": "how-it-works.html"
+    },
+    {
+      "title": "Success Stories",
+      "file": "success-stories.html"
+    },
+    {
+      "title": "Join My Team",
+      "file": "join.html"
+    },
+    {
+      "title": "Contact & Support",
+      "file": "contact.html"
+    }
+  ],
+  "design": {
+    "palette": [
+      "#050d1a",
+      "#08182d",
+      "#168fff",
+      "#56dcff",
+      "#d9f7ff"
+    ],
+    "font_heading": "Georgia",
+    "font_body": "Segoe UI / Arial"
+  },
+  "source_doc": "Brian_Cromley_Seven_Page_Website_Content(1).docx",
+  "notes": [
+    "No fabricated member statistics",
+    "Testimonials are placeholders until consent",
+    "Achievements require written verification",
+    "Referral URL and QR are placeholders"
+  ]
+}
